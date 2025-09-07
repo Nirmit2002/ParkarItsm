@@ -1,0 +1,177 @@
+2025-09-01 08:34:27 [2@srv01prod]
+CSRF check failed for User ID: 2 at /front/plugin.form.php
+2025-09-01 14:09:24 [2@srv01prod]
+CSRF check failed for User ID: 2 at /marketplace/glpisaml/front/config.form.php
+2025-09-01 16:05:00 [2@srv01prod]
+CSRF check failed for User ID: 2 at /marketplace/glpisaml/front/config.form.php
+2025-09-02 09:58:55 [8@srv01prod]
+User ID: 8 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 09:58:57 [9@srv01prod]
+User ID: 9 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 09:59:00 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 09:59:15 [8@srv01prod]
+User ID: 8 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:05:02 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:05:05 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:05:08 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:05:43 [9@srv01prod]
+User ID: 9 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:08:25 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:08:29 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 10:08:31 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/ticket.form.php with insufficient rights. Additional information: Missing CREATE right. Cannot view the new item form.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6531 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:297 displayFullPageForItem()
+2025-09-02 12:03:05 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/planning.php?date=2025-09-01&type=day with insufficient rights. Additional information: User is missing the 1 (READ) right for planning
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/planning.php:50 checkRight()
+2025-09-02 12:06:12 [11@srv01prod]
+User ID: 11 tried to access or perform an action on /front/reminder.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/reminder.php:38 checkCentralAccess()
+2025-09-02 12:46:08 [10@srv01prod]
+CSRF check failed for User ID: 10 at /front/tracking.injector.php
+2025-09-02 13:00:29 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/dropdown.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/front/dropdown.php:48 displayRightError()
+2025-09-02 13:00:32 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/itilcategory.form.php?id=1 with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/front/dropdown.common.form.php:49 displayRightError()
+		/var/www/html/glpi/front/itilcategory.form.php:39 include()
+2025-09-02 13:00:35 [10@srv01prod]
+User ID: 10 tried to access or perform an action on /front/dropdown.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/front/dropdown.php:48 displayRightError()
+2025-09-02 13:05:09 [2@srv01prod]
+CSRF check failed for User ID: 2 at /front/plugin.form.php
+2025-09-02 13:05:10 [2@srv01prod]
+CSRF check failed for User ID: 2 at /front/plugin.form.php
+2025-09-02 13:06:13 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/actors.php
+2025-09-02 13:06:29 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/actors.php
+2025-09-02 13:06:36 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/actors.php
+2025-09-02 13:06:50 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/actors.php
+2025-09-02 13:25:20 [10@srv01prod]
+CSRF check failed for User ID: 10 at /front/ticket.form.php
+2025-09-02 15:28:08 [2@srv01prod]
+CSRF check failed for User ID: 2 at /front/profile_user.form.php
+2025-09-02 16:05:56 [15@srv01prod]
+CSRF check failed for User ID: 15 at /front/ticket.form.php
+2025-09-04 15:35:38 [7@srv01prod]
+User ID: 7 tried to access or perform an action on /front/profile_user.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Profile_User ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3054 displayRightError()
+		/var/www/html/glpi/front/profile_user.form.php:45 check()
+2025-09-04 15:45:32 [2@srv01prod]
+User ID: 2 tried to access or perform an action on /front/entity.form.php?id=0 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6547 displayAccessDeniedPage()
+		/var/www/html/glpi/front/dropdown.common.form.php:176 displayFullPageForItem()
+		/var/www/html/glpi/front/entity.form.php:58 include()
+2025-09-04 15:45:34 [2@srv01prod]
+User ID: 2 tried to access or perform an action on /front/entity.form.php?id=0 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6547 displayAccessDeniedPage()
+		/var/www/html/glpi/front/dropdown.common.form.php:176 displayFullPageForItem()
+		/var/www/html/glpi/front/entity.form.php:58 include()
+2025-09-04 15:45:38 [2@srv01prod]
+User ID: 2 tried to access or perform an action on /front/entity.form.php?id=0 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6547 displayAccessDeniedPage()
+		/var/www/html/glpi/front/dropdown.common.form.php:176 displayFullPageForItem()
+		/var/www/html/glpi/front/entity.form.php:58 include()
+2025-09-04 15:45:39 [2@srv01prod]
+User ID: 2 tried to access or perform an action on /front/entity.form.php?id=0 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6547 displayAccessDeniedPage()
+		/var/www/html/glpi/front/dropdown.common.form.php:176 displayFullPageForItem()
+		/var/www/html/glpi/front/entity.form.php:58 include()
+2025-09-04 16:18:27 [7@srv01prod]
+CSRF check failed for User ID: 7 at /front/projectteam.form.php
+2025-09-04 17:03:36 [2@srv01prod]
+CSRF check failed for User ID: 2 at /front/group_user.form.php
+2025-09-04 17:30:58 [7@srv01prod]
+CSRF check failed for User ID: 7 at /front/project.form.php
+2025-09-04 17:46:47 [7@srv01prod]
+User ID: 7 tried to access or perform an action on /front/projectteam.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: ProjectTeam ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3054 displayRightError()
+		/var/www/html/glpi/front/projectteam.form.php:49 check()
+2025-09-04 17:46:55 [7@srv01prod]
+CSRF check failed for User ID: 7 at /front/projectteam.form.php
+2025-09-05 14:05:32 [7@srv01prod]
+User ID: 7 tried to access or perform an action on /front/knowbaseitem_item.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: KnowbaseItem_Item ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3054 displayRightError()
+		/var/www/html/glpi/front/knowbaseitem_item.form.php:51 check()
+2025-09-05 18:19:27 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/marketplace.php
+2025-09-05 21:20:27 [11@srv01prod]
+User ID: 11 tried to access or perform an action on /front/entity.form.php?id=1 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6454 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6547 displayAccessDeniedPage()
+		/var/www/html/glpi/front/dropdown.common.form.php:176 displayFullPageForItem()
+		/var/www/html/glpi/front/entity.form.php:58 include()
+2025-09-06 16:59:46 [2@srv01prod]
+CSRF check failed for User ID: 2 at /ajax/viewsubitem.php

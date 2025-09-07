@@ -1,0 +1,515 @@
+2025-09-01 13:53:54 [@srv01prod]
+We did not receive the required POST/GET headers, see: https://codeberg.org/QuinQuies/glpisaml/wiki/ACS.php for more information
+2025-09-01 13:53:54 [@srv01prod]
+================ BEGIN EXTENDED =================
+
+###############  ServerGlobal  ##################
+
+array (
+  'USER' => 'www-data',
+  'HOME' => '/var/www',
+  'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+  'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 6.1; WOW64) SkypeUriPreview Preview/0.5 skype-url-preview@microsoft.com',
+  'HTTP_MS_CV' => 'dnSETNPcaEau/Q/f7E8+Ww.0',
+  'HTTP_ACCEPT_LANGUAGE' => 'en',
+  'HTTP_CONNECTION' => 'close',
+  'HTTP_X_REAL_IP' => '52.112.49.196',
+  'HTTP_X_FORWARDED_FOR' => '52.112.49.196',
+  'HTTP_X_FORWARDED_PROTO' => 'https',
+  'HTTP_X_FORWARDED_SCHEME' => 'https',
+  'HTTP_HOST' => 'itsm.parkarlabs.com',
+  'REDIRECT_STATUS' => '200',
+  'SERVER_NAME' => 'itsm.parkarlabs.com',
+  'SERVER_PORT' => '88',
+  'SERVER_ADDR' => '195.35.21.7',
+  'REMOTE_USER' => '',
+  'REMOTE_PORT' => '59082',
+  'REMOTE_ADDR' => '208.109.235.220',
+  'SERVER_SOFTWARE' => 'nginx/1.24.0',
+  'GATEWAY_INTERFACE' => 'CGI/1.1',
+  'REQUEST_SCHEME' => 'http',
+  'SERVER_PROTOCOL' => 'HTTP/1.1',
+  'DOCUMENT_ROOT' => '/var/www/html/glpi',
+  'DOCUMENT_URI' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_URI' => '/marketplace/glpisaml/front/acs.php?idpId=1',
+  'SCRIPT_NAME' => '/marketplace/glpisaml/front/acs.php',
+  'CONTENT_LENGTH' => '',
+  'CONTENT_TYPE' => '',
+  'REQUEST_METHOD' => 'GET',
+  'QUERY_STRING' => 'idpId=1',
+  'SCRIPT_FILENAME' => '/var/www/html/glpi/marketplace/glpisaml/front/acs.php',
+  'PATH_INFO' => '',
+  'FCGI_ROLE' => 'RESPONDER',
+  'PHP_SELF' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_TIME_FLOAT' => 1756734834.100261,
+  'REQUEST_TIME' => 1756734834,
+)
+
+================= END EXTENDED ==================
+
+
+
+2025-09-02 08:53:50 [@srv01prod]
+GLPI did not expect an assertion from this Idp. The most likely reason is a race condition
+                                  causing an inconsistant loginState in the database or software bug. Please login again via the
+                                  GLPI-interface. Sorry for the inconvenience. See: https://codeberg.org/QuinQuies/glpisaml/wiki/LoginState.php 
+                                  for more information
+2025-09-02 08:53:50 [@srv01prod]
+================ BEGIN EXTENDED =================
+
+Unexpected assertion triggered while session was in a different phase then expected (2). This error was triggered by external source
+                                  with address:208.109.235.220. Possible causes include race-conditions or parallel calls using the same samlResponse.
+###############    StateObj    ##################
+
+\GlpiPlugin\Glpisaml\LoginState::__set_state(array(
+   'type' => -1,
+   'displaylist' => true,
+   'showdebug' => false,
+   'taborientation' => 'vertical',
+   'get_item_to_display_tab' => true,
+   'fields' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'userName' => '104.28.252.41',
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'glpiAuthed' => 0,
+    'samlAuthed' => 1,
+    'loginTime' => '2025-09-01 16:27:53',
+    'lastClickTime' => '2025-09-02 08:53:50',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'redirect' => NULL,
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'serverParams' => NULL,
+    'requestParams' => NULL,
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'loggedOff' => NULL,
+    'phase' => '3',
+  ),
+   'input' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:53:50',
+    'userName' => '104.28.252.41',
+    '_no_history' => false,
+  ),
+   'updates' => 
+  array (
+    0 => 'responseId',
+  ),
+   'oldvalues' => 
+  array (
+    'responseId' => '_8bf28d0f-458c-435f-9e0a-d01b7944c2de',
+  ),
+   'dohistory' => false,
+   'history_blacklist' => 
+  array (
+  ),
+   'auto_message_on_action' => true,
+   'no_form_page' => false,
+   'additional_fields_for_dictionnary' => 
+  array (
+  ),
+   'fkfield' => '',
+   'searchopt' => false,
+   'usenotepad' => false,
+   'deduplicate_queued_notifications' => true,
+   'right' => NULL,
+   'state' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:53:50',
+    'userName' => '104.28.252.41',
+  ),
+))
+
+================= END EXTENDED ==================
+
+
+
+2025-09-02 08:53:56 [@srv01prod]
+It looks like this samlResponse has already been used to authenticate a different user.
+                                 Maybe an error occurred and you pressed F5 and accidently resend the samlResponse that is
+                                 already registered as processed. For security reasons we can not allow processed samlResponses
+                                 to be processed again. Please login again to generate a new samlResponse. Sorry for any inconvenience.
+                                 If the problem presists, then please contact your administrator.
+                                 See: https://codeberg.org/QuinQuies/glpisaml/wiki/LoginState.php for more information
+2025-09-02 08:53:56 [@srv01prod]
+================ BEGIN EXTENDED =================
+
+samlResponse with registered ID was replayed in acs.php. Possibly the user pressed F5 when encountering
+                                  a different error or the response was send successively to the acs
+
+###############  ServerGlobal  ##################
+
+array (
+  'USER' => 'www-data',
+  'HOME' => '/var/www',
+  'HTTP_COOKIE' => 'glpi_b031fc63da38ec063927c709a352c50f=igttf4p8t224ama097tl1e6aln',
+  'HTTP_PRIORITY' => 'u=0, i',
+  'HTTP_ACCEPT_LANGUAGE' => 'en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,gu;q=0.6,hi;q=0.5',
+  'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd',
+  'HTTP_REFERER' => 'https://login.microsoftonline.com/',
+  'HTTP_SEC_FETCH_DEST' => 'document',
+  'HTTP_SEC_FETCH_USER' => '?1',
+  'HTTP_SEC_FETCH_MODE' => 'navigate',
+  'HTTP_SEC_FETCH_SITE' => 'cross-site',
+  'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
+  'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded',
+  'HTTP_ORIGIN' => 'https://login.microsoftonline.com',
+  'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+  'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+  'HTTP_SEC_CH_UA_PLATFORM' => '"Windows"',
+  'HTTP_SEC_CH_UA_MOBILE' => '?0',
+  'HTTP_SEC_CH_UA' => '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+  'HTTP_CACHE_CONTROL' => 'max-age=0',
+  'HTTP_CONTENT_LENGTH' => '7160',
+  'HTTP_CONNECTION' => 'close',
+  'HTTP_X_REAL_IP' => '104.28.252.41',
+  'HTTP_X_FORWARDED_FOR' => '104.28.252.41',
+  'HTTP_X_FORWARDED_PROTO' => 'https',
+  'HTTP_X_FORWARDED_SCHEME' => 'https',
+  'HTTP_HOST' => 'itsm.parkarlabs.com',
+  'REDIRECT_STATUS' => '200',
+  'SERVER_NAME' => 'itsm.parkarlabs.com',
+  'SERVER_PORT' => '88',
+  'SERVER_ADDR' => '195.35.21.7',
+  'REMOTE_USER' => '',
+  'REMOTE_PORT' => '51160',
+  'REMOTE_ADDR' => '208.109.235.220',
+  'SERVER_SOFTWARE' => 'nginx/1.24.0',
+  'GATEWAY_INTERFACE' => 'CGI/1.1',
+  'REQUEST_SCHEME' => 'http',
+  'SERVER_PROTOCOL' => 'HTTP/1.1',
+  'DOCUMENT_ROOT' => '/var/www/html/glpi',
+  'DOCUMENT_URI' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_URI' => '/marketplace/glpisaml/front/acs.php?idpId=1',
+  'SCRIPT_NAME' => '/marketplace/glpisaml/front/acs.php',
+  'CONTENT_LENGTH' => '7160',
+  'CONTENT_TYPE' => 'application/x-www-form-urlencoded',
+  'REQUEST_METHOD' => 'POST',
+  'QUERY_STRING' => 'idpId=1',
+  'SCRIPT_FILENAME' => '/var/www/html/glpi/marketplace/glpisaml/front/acs.php',
+  'PATH_INFO' => '',
+  'FCGI_ROLE' => 'RESPONDER',
+  'PHP_SELF' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_TIME_FLOAT' => 1756803236.847806,
+  'REQUEST_TIME' => 1756803236,
+)
+
+###############    StateObj    ##################
+
+\GlpiPlugin\Glpisaml\LoginState::__set_state(array(
+   'type' => -1,
+   'displaylist' => true,
+   'showdebug' => false,
+   'taborientation' => 'vertical',
+   'get_item_to_display_tab' => true,
+   'fields' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'userName' => '104.28.252.41',
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'glpiAuthed' => 0,
+    'samlAuthed' => 1,
+    'loginTime' => '2025-09-01 16:27:53',
+    'lastClickTime' => '2025-09-02 08:53:56',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'redirect' => NULL,
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'serverParams' => NULL,
+    'requestParams' => NULL,
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'loggedOff' => NULL,
+    'phase' => '3',
+  ),
+   'input' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:53:56',
+    'userName' => '104.28.252.41',
+    '_no_history' => false,
+  ),
+   'updates' => 
+  array (
+  ),
+   'oldvalues' => 
+  array (
+  ),
+   'dohistory' => false,
+   'history_blacklist' => 
+  array (
+  ),
+   'auto_message_on_action' => true,
+   'no_form_page' => false,
+   'additional_fields_for_dictionnary' => 
+  array (
+  ),
+   'fkfield' => '',
+   'searchopt' => false,
+   'usenotepad' => false,
+   'deduplicate_queued_notifications' => true,
+   'right' => NULL,
+   'state' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:53:56',
+    'userName' => '104.28.252.41',
+  ),
+))
+
+###############    StateObj    ##################
+
+\DOMDocument::__set_state(array(
+))
+
+================= END EXTENDED ==================
+
+
+
+2025-09-02 08:54:00 [@srv01prod]
+GLPI did not expect an assertion from this Idp. The most likely reason is a race condition
+                                  causing an inconsistant loginState in the database or software bug. Please login again via the
+                                  GLPI-interface. Sorry for the inconvenience. See: https://codeberg.org/QuinQuies/glpisaml/wiki/LoginState.php 
+                                  for more information
+2025-09-02 08:54:00 [@srv01prod]
+================ BEGIN EXTENDED =================
+
+Unexpected assertion triggered while session was in a different phase then expected (2). This error was triggered by external source
+                                  with address:208.109.235.220. Possible causes include race-conditions or parallel calls using the same samlResponse.
+###############    StateObj    ##################
+
+\GlpiPlugin\Glpisaml\LoginState::__set_state(array(
+   'type' => -1,
+   'displaylist' => true,
+   'showdebug' => false,
+   'taborientation' => 'vertical',
+   'get_item_to_display_tab' => true,
+   'fields' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'userName' => '104.28.252.41',
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'glpiAuthed' => 0,
+    'samlAuthed' => 1,
+    'loginTime' => '2025-09-01 16:27:53',
+    'lastClickTime' => '2025-09-02 08:54:00',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'redirect' => NULL,
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'serverParams' => NULL,
+    'requestParams' => NULL,
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'responseId' => '_88b1fb04-08d8-4fe1-a8c0-552cef2d6009',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'loggedOff' => NULL,
+    'phase' => '3',
+  ),
+   'input' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_88b1fb04-08d8-4fe1-a8c0-552cef2d6009',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:54:00',
+    'userName' => '104.28.252.41',
+    '_no_history' => false,
+  ),
+   'updates' => 
+  array (
+    0 => 'responseId',
+  ),
+   'oldvalues' => 
+  array (
+    'responseId' => '_9b001174-5f2e-4cac-8d5f-62c645c89bfb',
+  ),
+   'dohistory' => false,
+   'history_blacklist' => 
+  array (
+  ),
+   'auto_message_on_action' => true,
+   'no_form_page' => false,
+   'additional_fields_for_dictionnary' => 
+  array (
+  ),
+   'fkfield' => '',
+   'searchopt' => false,
+   'usenotepad' => false,
+   'deduplicate_queued_notifications' => true,
+   'right' => NULL,
+   'state' => 
+  array (
+    'id' => 26,
+    'userId' => 0,
+    'sessionId' => 'igttf4p8t224ama097tl1e6aln',
+    'sessionName' => 'glpi_b031fc63da38ec063927c709a352c50f',
+    'location' => '/marketplace/glpisaml/front/acs.php',
+    'glpiAuthed' => false,
+    'samlAuthed' => true,
+    'loginTime' => '2025-09-01 16:27:53',
+    'enforceLogoff' => 0,
+    'idpId' => 1,
+    'responseId' => '_88b1fb04-08d8-4fe1-a8c0-552cef2d6009',
+    'requestId' => 'ONELOGIN_fa010ee07c6d15c078fbf73a40199d28ae13d4b3',
+    'requesUnsol' => '0',
+    'loginFlowTrace' => 'a:2:{s:13:"logoutPressed";b:1;s:8:"finalIdp";s:7:"idpId:1";}',
+    'phase' => '3',
+    'database' => true,
+    'lastClickTime' => '2025-09-02 08:54:00',
+    'userName' => '104.28.252.41',
+  ),
+))
+
+================= END EXTENDED ==================
+
+
+
+2025-09-02 09:59:42 [8@srv01prod]
+We did not receive the required POST/GET headers, see: https://codeberg.org/QuinQuies/glpisaml/wiki/ACS.php for more information
+2025-09-02 09:59:42 [8@srv01prod]
+================ BEGIN EXTENDED =================
+
+###############  ServerGlobal  ##################
+
+array (
+  'USER' => 'www-data',
+  'HOME' => '/var/www',
+  'HTTP_COOKIE' => 'glpi_b031fc63da38ec063927c709a352c50f=8f791li11l4seqqiji294ovqnq',
+  'HTTP_PRIORITY' => 'u=0, i',
+  'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,en-IN;q=0.8',
+  'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd',
+  'HTTP_REFERER' => 'https://itsm.parkarlabs.com/front/ticket.form.php',
+  'HTTP_SEC_FETCH_DEST' => 'document',
+  'HTTP_SEC_FETCH_USER' => '?1',
+  'HTTP_SEC_FETCH_MODE' => 'navigate',
+  'HTTP_SEC_FETCH_SITE' => 'same-origin',
+  'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
+  'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0',
+  'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+  'HTTP_SEC_CH_UA_PLATFORM' => '"Windows"',
+  'HTTP_SEC_CH_UA_MOBILE' => '?0',
+  'HTTP_SEC_CH_UA' => '"Not;A=Brand";v="99", "Microsoft Edge";v="139", "Chromium";v="139"',
+  'HTTP_CONNECTION' => 'close',
+  'HTTP_X_REAL_IP' => '182.74.220.214',
+  'HTTP_X_FORWARDED_FOR' => '182.74.220.214',
+  'HTTP_X_FORWARDED_PROTO' => 'https',
+  'HTTP_X_FORWARDED_SCHEME' => 'https',
+  'HTTP_HOST' => 'itsm.parkarlabs.com',
+  'REDIRECT_STATUS' => '200',
+  'SERVER_NAME' => 'itsm.parkarlabs.com',
+  'SERVER_PORT' => '88',
+  'SERVER_ADDR' => '195.35.21.7',
+  'REMOTE_USER' => '',
+  'REMOTE_PORT' => '59854',
+  'REMOTE_ADDR' => '208.109.235.220',
+  'SERVER_SOFTWARE' => 'nginx/1.24.0',
+  'GATEWAY_INTERFACE' => 'CGI/1.1',
+  'REQUEST_SCHEME' => 'http',
+  'SERVER_PROTOCOL' => 'HTTP/1.1',
+  'DOCUMENT_ROOT' => '/var/www/html/glpi',
+  'DOCUMENT_URI' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_URI' => '/marketplace/glpisaml/front/acs.php?idpId=1',
+  'SCRIPT_NAME' => '/marketplace/glpisaml/front/acs.php',
+  'CONTENT_LENGTH' => '',
+  'CONTENT_TYPE' => '',
+  'REQUEST_METHOD' => 'GET',
+  'QUERY_STRING' => 'idpId=1',
+  'SCRIPT_FILENAME' => '/var/www/html/glpi/marketplace/glpisaml/front/acs.php',
+  'PATH_INFO' => '',
+  'FCGI_ROLE' => 'RESPONDER',
+  'PHP_SELF' => '/marketplace/glpisaml/front/acs.php',
+  'REQUEST_TIME_FLOAT' => 1756807182.91993,
+  'REQUEST_TIME' => 1756807182,
+)
+
+================= END EXTENDED ==================
+
+
+

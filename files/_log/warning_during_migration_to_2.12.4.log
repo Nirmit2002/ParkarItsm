@@ -1,0 +1,4 @@
+2025-09-02 13:04:59 [2@srv01prod]
+New rights has been added for plugin_tag_tag, you should review ACLs after update
+2025-09-02 13:04:59 [2@srv01prod]
+Tags now have rights. Please review all profiles to set the required level of rights.

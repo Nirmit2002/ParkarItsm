@@ -1,0 +1,2366 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Metademands Development Team
+# This file is distributed under the same license as the GLPI - Metademands plugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: GLPI - Metademands plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-24 12:20+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: hook.php:1082
+msgid "Metademand approver"
+msgstr ""
+
+#: hook.php:1095
+msgid "Metademand status"
+msgstr ""
+
+#: hook.php:1111
+msgid "Group child ticket"
+msgstr ""
+
+#: hook.php:1122
+msgid "Link to metademands"
+msgstr ""
+
+#: hook.php:1134
+msgid "Technician child ticket"
+msgstr ""
+
+#: hook.php:1574 inc/metademand.class.php:8033
+msgid "Running metademands"
+msgstr ""
+
+#: hook.php:1592 inc/metademand.class.php:8156
+msgid "Metademands to be closed"
+msgstr ""
+
+#: hook.php:1609 inc/metademand.class.php:8213
+msgid "Metademands to be validated"
+msgstr ""
+
+#: hook.php:1626 inc/metademand.class.php:8085
+msgid "Running metademands with tickets of my groups"
+msgstr ""
+
+#: setup.php:231 inc/menu.class.php:42 inc/metademand.class.php:89
+#: inc/profile.class.php:134 inc/profile.class.php:139
+#: inc/profile.class.php:230 inc/tools.class.php:130 inc/tools.class.php:207
+#: inc/tools.class.php:302 inc/tools.class.php:465
+msgid "Meta-Demand"
+msgid_plural "Meta-Demands"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ajax/adddraft.php:176
+msgid "Draft name is required"
+msgstr ""
+
+#: ajax/addform.php:173 ajax/createmetademands.php:329
+#, php-format
+msgid "There is no line on the mandatory table %s"
+msgstr ""
+
+#: ajax/addform.php:223
+msgid "Form name is required"
+msgstr ""
+
+#: ajax/createmetademands.php:213 front/wizard.form.php:181
+msgid "There is no line on the basket"
+msgstr ""
+
+#: ajax/deletedraft.php:59 inc/draft.class.php:222
+msgctxt "button"
+msgid "Load draft"
+msgstr ""
+
+#: ajax/deletedraft.php:65 inc/draft.class.php:247
+msgctxt "button"
+msgid "Delete draft"
+msgstr ""
+
+#: ajax/deletedraft.php:71 front/draft.form.php:26 inc/draft.class.php:257
+msgid "No draft available for this form"
+msgstr ""
+
+#: ajax/deleteform.php:59 inc/form.class.php:188 inc/form.class.php:503
+#: inc/form.class.php:594
+msgctxt "button"
+msgid "Load form"
+msgstr ""
+
+#: ajax/deleteform.php:65 inc/form.class.php:212 inc/stepform.class.php:418
+#: inc/stepform.class.php:588 inc/stepformread.class.php:201
+msgctxt "button"
+msgid "Delete form"
+msgstr ""
+
+#: ajax/deleteform.php:71 inc/form.class.php:224 inc/stepform.class.php:600
+#: inc/stepformread.class.php:120 inc/stepformread.class.php:213
+#: inc/wizard.class.php:761 inc/wizard.class.php:965
+msgid "No existing forms founded"
+msgstr ""
+
+#: ajax/displayGroupField.php:43 inc/metademandvalidation.class.php:483
+msgid "Attribute ticket to "
+msgstr ""
+
+#: ajax/export_metademand.php:85
+msgid "Error when creating export archive"
+msgstr ""
+
+#: ajax/getNextMessage.php:44
+msgid ""
+"Your form will be redirected to another group of people who will complete "
+"the following information."
+msgstr ""
+
+#: ajax/reloaditem.php:40 inc/field.class.php:803 inc/field.class.php:811
+#: inc/field.class.php:1339 inc/field.class.php:3220 inc/field.class.php:4584
+msgid "Object"
+msgstr ""
+
+#: ajax/show_check_value.php:41 inc/condition.class.php:158
+#: inc/condition.class.php:169 inc/condition.class.php:181
+#: inc/condition.class.php:222
+msgid "Empty"
+msgstr ""
+
+#: ajax/show_check_value.php:44 inc/condition.class.php:159
+#: inc/condition.class.php:170 inc/condition.class.php:182
+#: inc/condition.class.php:225
+msgid "Not empty"
+msgstr ""
+
+#: ajax/viewfieldinfos.php:43 inc/fieldcustomvalue.class.php:219
+#: inc/fieldparameter.class.php:205 inc/freetablefield.class.php:189
+msgid "Field informations"
+msgstr ""
+
+#: ajax/viewfieldinfos.php:54 inc/fieldcustomvalue.class.php:230
+#: inc/fieldparameter.class.php:216 inc/freetablefield.class.php:200
+msgid "Example"
+msgstr ""
+
+#: ajax/viewtypefields.php:55 inc/dropdown.class.php:246
+#: inc/dropdownmeta.class.php:1259 inc/dropdownobject.class.php:572
+#: inc/dropdownobject.class.php:664 inc/tel.class.php:120
+#: inc/text.class.php:117
+msgid "Link this to a user field"
+msgstr ""
+
+#: front/basketobject.form.php:72 inc/basketobject.class.php:80
+msgid "Reference catalog"
+msgstr ""
+
+#: front/condition.form.php:46
+msgid "You have to select a field"
+msgstr ""
+
+#: front/condition.form.php:68 front/condition.form.php:111
+msgid "You have to select an item"
+msgstr ""
+
+#: front/condition.form.php:90
+msgid "Condition not added"
+msgstr ""
+
+#: front/condition.form.php:134
+msgid "Condition"
+msgstr ""
+
+#: front/config.form.php:58 front/config.php:45 front/tools.php:41
+msgid "Please activate the plugin"
+msgstr ""
+
+#: front/draft.form.php:11 front/draft.php:8 front/draftcreation.php:57
+#: inc/draft.class.php:206 inc/wizard.class.php:387
+msgid "Your drafts"
+msgstr ""
+
+#: front/draft.php:11 front/draftcreation.php:59 inc/draft.class.php:170
+msgid "New draft"
+msgstr ""
+
+#: front/draftcreation.php:60 inc/draft.class.php:180 inc/draft.class.php:627
+#: inc/draft.class.php:634
+msgid "Draft name"
+msgstr ""
+
+#: front/draftcreation.php:61 inc/draft.class.php:116 inc/profile.class.php:159
+#: inc/stepform.class.php:503
+msgid "form"
+msgid_plural "forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: front/importcustomvalues.php:64
+msgid "Data imported successfully"
+msgstr ""
+
+#: front/importcustomvalues.php:67
+msgid "Impossible to read the CSV file"
+msgstr ""
+
+#: front/importcustomvalues.php:71
+msgid "Please upload a valid CSV file"
+msgstr ""
+
+#: front/nextGroup.form.php:64
+#, php-format
+msgid ""
+"The form has been sent to user %s from group %s, you can close the window"
+msgstr ""
+
+#: front/nextGroup.form.php:70
+#, php-format
+msgid "The form has been sent to the group %s, you can close the window"
+msgstr ""
+
+#: front/nextGroup.form.php:80 front/nextGroup.form.php:87
+#: front/nextGroup.form.php:97 inc/step.class.php:920
+msgid "Next recipient"
+msgstr ""
+
+#: front/nextGroup.form.php:88
+msgid "A problem occurred, the form was not sent"
+msgstr ""
+
+#: front/step.form.php:61
+msgid "Used blocks are mandatory"
+msgstr ""
+
+#: front/stepform.php:38 front/stepform.php:40 front/stepformread.php:38
+#: front/stepformread.php:40 inc/menu.class.php:81
+msgid "Continue metademand"
+msgstr ""
+
+#: front/tools.form.php:43
+msgid "Empty option has been deleted"
+msgstr ""
+
+#: front/tools.form.php:54
+msgid "Empty custom value has been cleaned"
+msgstr ""
+
+#: front/wizard.form.php:122
+msgid "This metademand cannot be used with this entity"
+msgstr ""
+
+#: front/wizard.form.php:316 front/wizard.form.php:590 inc/menu.class.php:56
+#: inc/menu.class.php:61
+msgid "Create a metademand"
+msgstr ""
+
+#: front/wizard.form.php:503
+msgid "There is a problem with the basket"
+msgstr ""
+
+#: inc/basket.class.php:50
+msgid "Basket"
+msgstr ""
+
+#: inc/basket.class.php:135 inc/basket.class.php:1423 inc/basket.class.php:1860
+#: inc/basket.class.php:2177 inc/basketobject.class.php:116
+#: inc/basketobject.class.php:221
+msgid "Reference"
+msgstr ""
+
+#: inc/basket.class.php:137 inc/basket.class.php:1424 inc/basket.class.php:1862
+#: inc/basket.class.php:2178 inc/basketobject.class.php:99
+#: inc/basketobject.class.php:197
+msgid "Designation"
+msgstr ""
+
+#: inc/basket.class.php:144 inc/basket.class.php:1453 inc/basket.class.php:1885
+msgid "Estimated unit price"
+msgstr ""
+
+#: inc/basket.class.php:151 inc/basket.class.php:1459 inc/basket.class.php:1876
+#: inc/basket.class.php:2185
+msgid "Unit"
+msgstr ""
+
+#: inc/basket.class.php:154 inc/basket.class.php:1461 inc/basket.class.php:1892
+#: inc/basket.class.php:2194
+msgid "Unit price (HT)"
+msgstr ""
+
+#: inc/basket.class.php:160 inc/basket.class.php:1467 inc/basket.class.php:1880
+#: inc/basket.class.php:2180 inc/basket.class.php:2217
+msgid "Quantity"
+msgstr ""
+
+#: inc/basket.class.php:163
+msgid "Select"
+msgstr ""
+
+#: inc/basket.class.php:170 inc/basket.class.php:1473 inc/basket.class.php:1900
+#: inc/basket.class.php:2197
+msgid "Total (HT)"
+msgstr ""
+
+#: inc/basket.class.php:173 inc/basket.class.php:178 inc/basket.class.php:183
+#: inc/basket.class.php:1475 inc/basket.class.php:1478
+#: inc/basket.class.php:1481 inc/basket.class.php:2115
+#: inc/basket.class.php:2119
+msgid "Total"
+msgstr ""
+
+#: inc/basket.class.php:195
+msgid "Search.."
+msgstr ""
+
+#: inc/basket.class.php:198
+msgid "Search for names.."
+msgstr ""
+
+#: inc/basket.class.php:201
+msgid "Search for description.."
+msgstr ""
+
+#: inc/basket.class.php:239 inc/basket.class.php:382 inc/basket.class.php:477
+#: inc/basket.class.php:1551 inc/basket.class.php:1621
+#: inc/basket.class.php:1973
+msgid "On quotation"
+msgstr ""
+
+#: inc/basket.class.php:449
+msgid "With quantity"
+msgstr ""
+
+#: inc/basket.class.php:461
+msgid "With unit price (HT)"
+msgstr ""
+
+#: inc/basket.class.php:486
+msgid "Accessory"
+msgstr ""
+
+#: inc/basket.class.php:509 inc/checkbox.class.php:270
+#: inc/condition.class.php:351 inc/condition.class.php:490
+#: inc/condition.class.php:592 inc/condition.class.php:918
+#: inc/dropdown.class.php:271 inc/dropdownmeta.class.php:1304
+#: inc/dropdownmultiple.class.php:724 inc/dropdownobject.class.php:741
+#: inc/field.class.php:1341 inc/fieldoption.class.php:343
+#: inc/radio.class.php:268 inc/yesno.class.php:129
+msgid "Value to check"
+msgstr ""
+
+#: inc/basket.class.php:510 inc/checkbox.class.php:290
+#: inc/checkbox.class.php:303 inc/dropdown.class.php:305
+#: inc/dropdown.class.php:341 inc/dropdownmeta.class.php:1374
+#: inc/dropdownmeta.class.php:1384 inc/dropdownmeta.class.php:1405
+#: inc/dropdownmultiple.class.php:845 inc/dropdownobject.class.php:805
+#: inc/dropdownobject.class.php:808 inc/dropdownobject.class.php:818
+#: inc/dropdownobject.class.php:840 inc/dropdownobject.class.php:856
+#: inc/dropdownobject.class.php:867 inc/radio.class.php:288
+#: inc/radio.class.php:301
+msgid "Not null value"
+msgstr ""
+
+#: inc/basket.class.php:759 inc/checkbox.class.php:507
+#: inc/dropdown.class.php:509 inc/dropdownmeta.class.php:1583
+#: inc/dropdownmultiple.class.php:1092 inc/dropdownmultiple.class.php:1226
+#: inc/dropdownobject.class.php:1018 inc/email.class.php:325
+#: inc/radio.class.php:447 inc/tel.class.php:327 inc/text.class.php:325
+#: inc/textarea.class.php:278 inc/url.class.php:325 inc/wizard.class.php:1430
+#: inc/wizard.class.php:1579 inc/yesno.class.php:270
+msgctxt "button"
+msgid "Save & Post"
+msgstr ""
+
+#: inc/basket.class.php:761 inc/checkbox.class.php:508
+#: inc/dropdown.class.php:510 inc/dropdownmeta.class.php:1585
+#: inc/dropdownmultiple.class.php:1094 inc/dropdownmultiple.class.php:1228
+#: inc/dropdownobject.class.php:1019 inc/email.class.php:327
+#: inc/radio.class.php:448 inc/tel.class.php:329 inc/text.class.php:326
+#: inc/textarea.class.php:280 inc/url.class.php:327 inc/wizard.class.php:1199
+#: inc/wizard.class.php:1433 inc/wizard.class.php:1541
+#: inc/wizard.class.php:1550 inc/wizard.class.php:1583
+#: inc/wizard.class.php:1589 inc/wizard.class.php:2093 inc/yesno.class.php:271
+msgid "Next"
+msgstr ""
+
+#: inc/basket.class.php:1413
+msgid "Basket summary"
+msgstr ""
+
+#: inc/basket.class.php:1653
+msgid "Grand total"
+msgstr ""
+
+#: inc/basket.class.php:1658
+msgid "* The prices are estimates and do not act as an estimate"
+msgstr ""
+
+#: inc/basket.class.php:1666 inc/basket.class.php:2113
+#: inc/freetable.class.php:718 inc/freetable.class.php:1120
+#: inc/metademandpdf.class.php:413 inc/metademandpdf.class.php:507
+msgid "Grand total (HT)"
+msgstr ""
+
+#: inc/basket.class.php:1681 inc/basketline.class.php:94
+msgctxt "button"
+msgid "Send order"
+msgstr ""
+
+#: inc/basket.class.php:1753
+msgid "No items on basket"
+msgstr ""
+
+#: inc/basket.class.php:1869
+msgid "Order type"
+msgstr ""
+
+#: inc/basket.class.php:1981
+msgid "On catalog"
+msgstr ""
+
+#: inc/basketline.class.php:65
+msgid "Your basket"
+msgstr ""
+
+#: inc/basketline.class.php:69
+msgctxt "button"
+msgid "Clear the basket"
+msgstr ""
+
+#: inc/basketline.class.php:224
+msgctxt "button"
+msgid "Update this line"
+msgstr ""
+
+#: inc/basketline.class.php:230
+msgctxt "button"
+msgid "Delete this line"
+msgstr ""
+
+#: inc/basketline.class.php:354
+msgid "The line has been updated"
+msgstr ""
+
+#: inc/basketline.class.php:365
+msgid "The line has been deleted"
+msgstr ""
+
+#: inc/basketobject.class.php:50
+msgid "This reference already exists"
+msgstr ""
+
+#: inc/basketobject.class.php:55
+msgid "The designation is mandatory"
+msgstr ""
+
+#: inc/basketobject.class.php:60
+msgid "Reference is mandatory"
+msgstr ""
+
+#: inc/basketobject.class.php:66
+msgid "The object type is mandatory"
+msgstr ""
+
+#: inc/basketobjecttranslation.class.php:292
+#: inc/basketobjecttypetranslation.class.php:270
+msgid "Translation"
+msgstr ""
+
+#: inc/basketobjecttype.class.php:47
+msgid "Object type"
+msgid_plural "Object types"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/checkbox.class.php:51
+msgid "Checkbox"
+msgstr ""
+
+#: inc/checkbox.class.php:173 inc/dropdownmeta.class.php:1044
+#: inc/dropdownmultiple.class.php:551 inc/fieldcustomvalue.class.php:559
+#: inc/freetable.class.php:789 inc/freetablefield.class.php:335
+#: inc/radio.class.php:173
+msgid "Rank"
+msgstr ""
+
+#: inc/checkbox.class.php:195 inc/dropdownmeta.class.php:1069
+#: inc/dropdownmultiple.class.php:488 inc/dropdownmultiple.class.php:576
+#: inc/fieldcustomvalue.class.php:578 inc/radio.class.php:195
+#: inc/yesno.class.php:98
+msgid "Default value"
+msgid_plural "Default values"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/checkschema.class.php:50
+msgid "Schema check"
+msgstr ""
+
+#: inc/checkschema.class.php:141
+msgid "Failed to check the sanity of the tables!"
+msgstr ""
+
+#: inc/checkschema.class.php:159
+msgid "The plugin schema is good"
+msgstr ""
+
+#: inc/condition.class.php:90
+msgid "Conditional display"
+msgid_plural "Conditional displays"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/condition.class.php:157 inc/condition.class.php:180
+#: inc/condition.class.php:219
+msgid "Regex"
+msgstr ""
+
+#: inc/condition.class.php:240
+msgid "AND"
+msgstr ""
+
+#: inc/condition.class.php:241
+msgid "OR"
+msgstr ""
+
+#: inc/condition.class.php:275 inc/condition.class.php:293
+msgid "Always displayed"
+msgstr ""
+
+#: inc/condition.class.php:276 inc/condition.class.php:296
+msgid "Hidden unless"
+msgstr ""
+
+#: inc/condition.class.php:277 inc/condition.class.php:299
+msgid "Displayed unless"
+msgstr ""
+
+#: inc/condition.class.php:317
+msgid "Rule"
+msgstr ""
+
+#: inc/condition.class.php:320
+msgid "Submit button display"
+msgstr ""
+
+#: inc/condition.class.php:334
+msgid "Apply"
+msgstr ""
+
+#: inc/condition.class.php:347 inc/condition.class.php:486
+#: inc/condition.class.php:609 inc/condition.class.php:914
+msgid "Logical operator"
+msgstr ""
+
+#: inc/condition.class.php:348 inc/condition.class.php:487
+#: inc/condition.class.php:915 inc/field.class.php:355
+msgid "Field"
+msgstr ""
+
+#: inc/condition.class.php:349 inc/condition.class.php:916
+#: inc/field.class.php:4575
+msgid "Field type"
+msgstr ""
+
+#: inc/condition.class.php:350 inc/condition.class.php:489
+#: inc/condition.class.php:917
+msgid "Equality operator"
+msgstr ""
+
+#: inc/condition.class.php:352 inc/condition.class.php:491
+#: inc/condition.class.php:600 inc/condition.class.php:919
+msgid "Pool"
+msgstr ""
+
+#: inc/condition.class.php:354 inc/condition.class.php:921
+msgid "Order of execution and grouping of conditions"
+msgstr ""
+
+#: inc/condition.class.php:479
+msgid "List of conditions"
+msgstr ""
+
+#: inc/condition.class.php:573
+msgid "No conditions founded"
+msgstr ""
+
+#: inc/config.class.php:59
+msgid "Plugin setup"
+msgstr ""
+
+#: inc/config.class.php:104
+msgid "Setup"
+msgstr ""
+
+#: inc/config.class.php:142
+msgid "Configuration of the meta-demand plugin"
+msgstr ""
+
+#: inc/config.class.php:146
+msgid "Enable the update / add of simple ticket to metademand"
+msgstr ""
+
+#: inc/config.class.php:153
+msgid "Enable display metademands via icons"
+msgstr ""
+
+#: inc/config.class.php:162
+msgid "Parent ticket tag"
+msgstr ""
+
+#: inc/config.class.php:170
+msgid "Son ticket tag"
+msgstr ""
+
+#: inc/config.class.php:180
+msgid "Childs tickets get parent content"
+msgstr ""
+
+#: inc/config.class.php:187
+msgid "Create PDF"
+msgstr ""
+
+#: inc/config.class.php:196
+msgid "Use drafts"
+msgstr ""
+
+#: inc/config.class.php:203
+msgid "Show only differences between last form and new form in ticket content"
+msgstr ""
+
+#: inc/config.class.php:212
+msgid "Language Tech"
+msgstr ""
+
+#: inc/config.class.php:219
+msgid "Display metademands list into ServiceCatalog plugin"
+msgstr ""
+
+#: inc/config.class.php:228
+msgid "Allow adding groups by regex"
+msgstr ""
+
+#: inc/config.class.php:235
+msgid "See top metademands"
+msgstr ""
+
+#: inc/config.class.php:246
+msgid "Icon for incidents"
+msgstr ""
+
+#: inc/config.class.php:274
+msgid "Icon for requests"
+msgstr ""
+
+#: inc/config.class.php:304
+msgid "Icon for problems"
+msgstr ""
+
+#: inc/config.class.php:332
+msgid "Icon for changes"
+msgstr ""
+
+#: inc/config.class.php:362
+msgid "Configuration of the Service Catalog plugin"
+msgstr ""
+
+#: inc/config.class.php:365
+msgid "Title for Service Catalog widget"
+msgstr ""
+
+#: inc/config.class.php:376
+msgid "Comment for Service Catalog widget"
+msgstr ""
+
+#: inc/config.class.php:388
+msgid "Icon for Service Catalog widget"
+msgstr ""
+
+#: inc/configstep.class.php:67
+msgid "Step by step settings"
+msgstr ""
+
+#: inc/configstep.class.php:75
+msgid "Both"
+msgstr ""
+
+#: inc/configstep.class.php:142
+msgid "See blocks as tab"
+msgstr ""
+
+#: inc/configstep.class.php:148
+msgid "Activate supervisor validation"
+msgstr ""
+
+#: inc/configstep.class.php:159
+msgid "The user must select a defined user of the selected groups"
+msgstr ""
+
+#: inc/configstep.class.php:166
+msgid "Link multiple groups to a block"
+msgstr ""
+
+#: inc/configstep.class.php:177
+msgid "Add all form actors as ticket requester"
+msgstr ""
+
+#: inc/configstep.class.php:183
+msgid "Interface"
+msgstr ""
+
+#: inc/date.class.php:51
+msgid "Date"
+msgstr ""
+
+#: inc/date.class.php:100 inc/datetime.class.php:100 inc/dropdown.class.php:233
+#: inc/dropdownmeta.class.php:1233 inc/dropdownobject.class.php:601
+#: inc/dropdownobject.class.php:683
+msgid "Use this field for child ticket field"
+msgstr ""
+
+#: inc/date.class.php:107 inc/dateinterval.class.php:110
+#: inc/datetime.class.php:107 inc/datetimeinterval.class.php:106
+msgid "Day greater or equal to now"
+msgstr ""
+
+#: inc/date.class.php:116 inc/dateinterval.class.php:117
+#: inc/datetime.class.php:116 inc/datetimeinterval.class.php:113
+msgid "Define the default date"
+msgstr ""
+
+#: inc/date.class.php:122 inc/dateinterval.class.php:127
+#: inc/datetime.class.php:122 inc/datetimeinterval.class.php:123
+msgid "Additional number day to the default date"
+msgstr ""
+
+#: inc/dateinterval.class.php:51
+msgid "Date interval"
+msgstr ""
+
+#: inc/datetime.class.php:51
+msgid "Date & Hour"
+msgstr ""
+
+#: inc/datetimeinterval.class.php:51
+msgid "Date & Hour interval"
+msgstr ""
+
+#: inc/draft.class.php:184 inc/draft.class.php:556 inc/draft.class.php:638
+msgctxt "button"
+msgid "Save as draft"
+msgstr ""
+
+#: inc/draft.class.php:193 inc/form.class.php:106
+msgctxt "button"
+msgid "Clean form"
+msgstr ""
+
+#: inc/draft.class.php:235
+msgctxt "button"
+msgid "Save draft"
+msgstr ""
+
+#: inc/draft.class.php:569 inc/wizard.class.php:2196
+msgid ""
+"Careful all the lines are not confirm, are you sure you want to continue ?"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:64 inc/freetablefield.class.php:130
+msgid "Dropdown"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:258
+msgid "This field is mandatory, please select your equipment"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:763
+msgid "No equipment founded"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:1241 inc/dropdownmultiple.class.php:651
+msgid "Classic display"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:1242
+msgid "Icon display"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:1245 inc/dropdownmultiple.class.php:655
+msgid "Display type of the field"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:1283 inc/dropdownobject.class.php:632
+msgid "Read-Only"
+msgstr ""
+
+#: inc/dropdownmeta.class.php:1290
+msgid "Hidden field"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:57
+msgid "Dropdown multiple"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:492
+msgid "Display value in the dropdown"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:493
+msgid "Select all"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:494
+msgid "Unselect all"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:652
+msgid "Double column display"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:669 inc/dropdownobject.class.php:593
+msgid "Only users of my groups"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:679 inc/dropdownobject.class.php:613
+msgid "Use id of requester by default"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:686 inc/dropdownobject.class.php:620
+msgid "Use id of supervisor requester by default"
+msgstr ""
+
+#: inc/dropdownmultiple.class.php:698 inc/dropdownobject.class.php:639
+#: inc/fieldparameter.class.php:816
+msgid "Informations to display in ticket and PDF"
+msgstr ""
+
+#: inc/dropdownobject.class.php:51
+msgid "Glpi Object"
+msgstr ""
+
+#: inc/email.class.php:171 inc/tel.class.php:174 inc/text.class.php:172
+#: inc/textarea.class.php:138 inc/url.class.php:171
+msgid "If field empty"
+msgstr ""
+
+#: inc/field.class.php:156 inc/ticket_field.class.php:56
+msgid "Wizard creation"
+msgstr ""
+
+#: inc/field.class.php:386 inc/field.class.php:772 inc/field.class.php:1187
+#: inc/field.class.php:3285 inc/field.class.php:4565 inc/step.class.php:384
+#: inc/step.class.php:469 inc/step.class.php:611 inc/wizard.class.php:1950
+msgid "Block"
+msgstr ""
+
+#: inc/field.class.php:416 inc/field.class.php:916
+msgid "Display field after"
+msgstr ""
+
+#: inc/field.class.php:506
+msgid "Please add a type category field"
+msgstr ""
+
+#: inc/field.class.php:539 inc/field.class.php:3218 inc/field.class.php:3303
+msgid "Additional label"
+msgstr ""
+
+#: inc/field.class.php:767
+msgid "Remember to activate basket mode on your metademand !"
+msgstr ""
+
+#: inc/field.class.php:947
+msgid "Warning : there is no custom values for this object"
+msgstr ""
+
+#: inc/field.class.php:991
+msgid "Add a new field"
+msgstr ""
+
+#: inc/field.class.php:995
+msgid "Add a existing field"
+msgstr ""
+
+#: inc/field.class.php:1254
+msgid ""
+"The fields are not ordered correctly, you will not be able to order them!"
+msgstr ""
+
+#: inc/field.class.php:1258 inc/field.class.php:1265
+msgctxt "button"
+msgid "Do you want to fix them ?"
+msgstr ""
+
+#: inc/field.class.php:1302
+msgid "Warning : there are fields without parameters, please check"
+msgstr ""
+
+#: inc/field.class.php:1309
+msgid "Warning : there are fields without custom values, please check"
+msgstr ""
+
+#: inc/field.class.php:1340 inc/freetable.class.php:855
+#: inc/freetablefield.class.php:419
+msgid "Mandatory"
+msgstr ""
+
+#: inc/field.class.php:1343 inc/fieldparameter.class.php:417
+msgid "Display into the basket"
+msgstr ""
+
+#: inc/field.class.php:1345 inc/fieldparameter.class.php:451
+msgid "Use this field as object field"
+msgstr ""
+
+#: inc/field.class.php:1346 inc/fieldoption.class.php:344
+#: inc/fieldoption.class.php:1055
+msgid "Launch a task with the field"
+msgstr ""
+
+#: inc/field.class.php:1347
+msgid "Actions"
+msgstr ""
+
+#: inc/field.class.php:1476
+msgid "Multiples"
+msgstr ""
+
+#: inc/field.class.php:1598
+msgid "Are you sure you want to delete this field ?"
+msgstr ""
+
+#: inc/field.class.php:1629
+msgid "Block overview"
+msgstr ""
+
+#: inc/field.class.php:1810
+msgid "Father's field"
+msgstr ""
+
+#: inc/field.class.php:2215
+msgid "My values"
+msgstr ""
+
+#: inc/field.class.php:2217
+msgid "Category of the metademand"
+msgstr ""
+
+#: inc/field.class.php:2499
+#, php-format
+msgid "Maximum number of documents : %s "
+msgstr ""
+
+#: inc/field.class.php:3294
+msgid "Order"
+msgstr ""
+
+#: inc/field.class.php:3402
+msgid "Modify icon"
+msgstr ""
+
+#: inc/field.class.php:3403
+msgid "Modify color"
+msgstr ""
+
+#: inc/field.class.php:3430 inc/field.class.php:3451
+msgid "You cannot do this for this field"
+msgstr ""
+
+#: inc/field.class.php:4546
+msgid "Filter"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:72
+msgid "Custom value"
+msgid_plural "Custom values"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/fieldcustomvalue.class.php:306
+msgid "You have duplicates rank!"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:316
+msgid ""
+"The ranks are not ordered correctly, you will not be able to order them!"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:320 inc/fieldcustomvalue.class.php:327
+#: inc/tools.class.php:485
+msgctxt "button"
+msgid "Do you want to fix them ? Warning you must check your options after!"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:513
+msgid "Reset and import custom values"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:524
+msgid "Are you sure ? Custom values will be deleted !"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:525
+msgid ""
+"Please respect this format : name; display by default(0|1); comment; - "
+"sorted by display order"
+msgstr ""
+
+#: inc/fieldcustomvalue.class.php:662
+msgid "You can't add a custom value without name"
+msgstr ""
+
+#: inc/fieldoption.class.php:74
+msgid "Option"
+msgid_plural "Options"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/fieldoption.class.php:130 inc/fieldoption.class.php:345
+#: inc/fieldoption.class.php:1067
+msgid "Make this field mandatory"
+msgstr ""
+
+#: inc/fieldoption.class.php:139 inc/fieldoption.class.php:346
+#: inc/fieldoption.class.php:1094
+msgid "Display this hidden field"
+msgstr ""
+
+#: inc/fieldoption.class.php:281
+msgid "No options are allowed for this field type"
+msgstr ""
+
+#: inc/fieldoption.class.php:290
+msgid ""
+"Options aren't available for a field whose value is linked to a user field"
+msgstr ""
+
+#: inc/fieldoption.class.php:317
+msgid "Add a new option"
+msgstr ""
+
+#: inc/fieldoption.class.php:336
+msgid "List of options"
+msgstr ""
+
+#: inc/fieldoption.class.php:347 inc/fieldoption.class.php:1118
+msgid "Display this hidden block"
+msgstr ""
+
+#: inc/fieldoption.class.php:348 inc/fieldoption.class.php:1164
+msgid "Display this hidden block in the same block"
+msgstr ""
+
+#: inc/fieldoption.class.php:349 inc/fieldoption.class.php:1189
+msgid "Childs blocks"
+msgstr ""
+
+#: inc/fieldoption.class.php:350 inc/fieldoption.class.php:1205
+msgid "Launch a validation"
+msgstr ""
+
+#: inc/fieldoption.class.php:351 inc/fieldoption.class.php:1232
+msgid "Bind to the value of this checkbox"
+msgstr ""
+
+#: inc/fieldoption.class.php:1057
+msgid "If the value selected equals the value to check, the task is created"
+msgstr ""
+
+#: inc/fieldoption.class.php:1069
+msgid ""
+"If the value selected equals the value to check, the field becomes mandatory"
+msgstr ""
+
+#: inc/fieldoption.class.php:1096
+msgid ""
+"If the value selected equals the value to check, the field becomes visible"
+msgstr ""
+
+#: inc/fieldoption.class.php:1120
+msgid ""
+"If the value selected equals the value to check, the block becomes visible"
+msgstr ""
+
+#: inc/fieldoption.class.php:1145
+msgid ""
+"This block is already used by another field. You can have some problems if "
+"the save value to check is used"
+msgstr ""
+
+#: inc/fieldoption.class.php:1166
+msgid ""
+"If the value selected equals the value to check, the block becomes visible "
+"on the same block"
+msgstr ""
+
+#: inc/fieldoption.class.php:1191
+msgid ""
+"If child blocks exist, these blocks are hidden when you deselect the option "
+"configured"
+msgstr ""
+
+#: inc/fieldoption.class.php:1207
+msgid ""
+"If the value selected equals the value to check, the validation is sent to "
+"the user"
+msgstr ""
+
+#: inc/fieldoption.class.php:1234
+msgid ""
+"If the selected value is equal to the value to check, the checkbox value is "
+"set"
+msgstr ""
+
+#: inc/fieldoption.class.php:1351 inc/mailtask.class.php:150
+#: inc/step.class.php:345 inc/step.class.php:623 inc/step.class.php:637
+#: inc/task.class.php:765 inc/task.class.php:1162 inc/tickettask.class.php:168
+#, php-format
+msgid "Block %s"
+msgstr ""
+
+#: inc/fieldparameter.class.php:78
+msgid "Parameter"
+msgid_plural "Parameters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/fieldparameter.class.php:397 inc/metademand.class.php:1316
+msgid "Hide title"
+msgstr ""
+
+#: inc/fieldparameter.class.php:409
+msgid "Takes the whole row"
+msgstr ""
+
+#: inc/fieldparameter.class.php:634
+msgid "Link this to a plugin \"fields\" field"
+msgstr ""
+
+#: inc/form.class.php:83
+msgid "New model"
+msgstr ""
+
+#: inc/form.class.php:92
+msgid "Form name"
+msgstr ""
+
+#: inc/form.class.php:96
+msgctxt "button"
+msgid "Save as model"
+msgstr ""
+
+#: inc/form.class.php:200
+msgctxt "button"
+msgid "Save model"
+msgstr ""
+
+#: inc/form.class.php:363
+msgid "Limited to your last 20 forms"
+msgstr ""
+
+#: inc/form.class.php:392 inc/form.class.php:464
+msgid "Initial form"
+msgid_plural "Initial forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/form.class.php:405 inc/form.class.php:562
+msgid "Associated form"
+msgid_plural "Associated forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/form.class.php:474 inc/form.class.php:571
+msgid "See form"
+msgstr ""
+
+#: inc/freetable.class.php:52
+msgid "Free table"
+msgstr ""
+
+#: inc/freetable.class.php:131 inc/freetable.class.php:1074
+msgid "Total (TTC)"
+msgstr ""
+
+#: inc/freetable.class.php:222
+msgid "You can't create a new line when there is an existing one"
+msgstr ""
+
+#: inc/freetable.class.php:717 inc/freetable.class.php:1119
+#: inc/metademandpdf.class.php:498
+msgid "Grand total (TTC)"
+msgstr ""
+
+#: inc/freetable.class.php:718 inc/freetable.class.php:1120
+#: inc/metademandpdf.class.php:507
+msgid "(if VAT 20%)"
+msgstr ""
+
+#: inc/freetable.class.php:751
+msgid "Validate the basket"
+msgstr ""
+
+#: inc/freetable.class.php:801 inc/freetablefield.class.php:336
+msgid "Internal name"
+msgstr ""
+
+#: inc/freetable.class.php:808 inc/freetablefield.class.php:349
+#: inc/information.class.php:164
+msgid "Type"
+msgstr ""
+
+#: inc/freetable.class.php:815 inc/freetablefield.class.php:388
+msgid "Display name"
+msgstr ""
+
+#: inc/freetable.class.php:831 inc/freetablefield.class.php:396
+msgid "Dropdown values"
+msgstr ""
+
+#: inc/freetable.class.php:832 inc/freetablefield.class.php:397
+msgid "One value by line, separated by comma"
+msgstr ""
+
+#: inc/freetablefield.class.php:52 inc/freetablefield.class.php:226
+msgid "Free table field"
+msgid_plural "Free table fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/freetablefield.class.php:129 inc/text.class.php:51
+msgid "Text"
+msgstr ""
+
+#: inc/freetablefield.class.php:131 inc/number.class.php:51
+msgid "Number"
+msgstr ""
+
+#: inc/freetablefield.class.php:227
+msgid "(6 fields maximum)"
+msgstr ""
+
+#: inc/freetablefield.class.php:337
+msgid "No spaces, no special characters"
+msgstr ""
+
+#: inc/freetablefield.class.php:452
+msgid "You can't add a field without name"
+msgstr ""
+
+#: inc/freetablefield.class.php:461
+msgid "You can't add a field without type"
+msgstr ""
+
+#: inc/group.class.php:55
+msgid "Groups rights"
+msgstr ""
+
+#: inc/group.class.php:181
+msgid "Define visibility"
+msgstr ""
+
+#: inc/group.class.php:186
+msgid "Visibility"
+msgstr ""
+
+#: inc/group.class.php:187
+msgid "Only these groups"
+msgstr ""
+
+#: inc/group.class.php:188
+msgid "All groups and not these groups"
+msgstr ""
+
+#: inc/group.class.php:255
+msgid "Add a group"
+msgstr ""
+
+#: inc/group.class.php:272
+msgid "Regular expression"
+msgstr ""
+
+#: inc/group.class.php:309
+msgid "Groups allowed to enter a demand"
+msgstr ""
+
+#: inc/groupconfig.class.php:53
+msgid "Groups visibility"
+msgstr ""
+
+#: inc/information.class.php:54
+msgid "Informations"
+msgstr ""
+
+#: inc/information.class.php:168
+msgid "Information"
+msgstr ""
+
+#: inc/information.class.php:169
+msgid "Warning"
+msgstr ""
+
+#: inc/information.class.php:170
+msgid "Alert"
+msgstr ""
+
+#: inc/interticketfollowup.class.php:50 inc/interticketfollowup.class.php:78
+#: inc/profile.class.php:236
+msgid "Inter ticket followup"
+msgid_plural "Inter ticket followups"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/interticketfollowup.class.php:144
+msgid "All tickets"
+msgstr ""
+
+#: inc/interticketfollowup.class.php:292
+msgid "Target followup"
+msgstr ""
+
+#: inc/link.class.php:113
+msgid "Button Type"
+msgstr ""
+
+#: inc/link.class.php:117
+msgid "button"
+msgstr ""
+
+#: inc/link.class.php:122
+msgid "*use field \"Additional label\" for the button title"
+msgstr ""
+
+#: inc/mailtask.class.php:54 inc/metademandtask.class.php:56
+#: inc/task.class.php:65 inc/ticket_metademand.class.php:53
+#: inc/ticket_task.class.php:50 inc/tickettask.class.php:56
+msgid "Task creation"
+msgstr ""
+
+#: inc/mailtask.class.php:131 inc/task.class.php:547
+#: inc/tickettask.class.php:149
+msgid "Use block"
+msgstr ""
+
+#: inc/mailtask.class.php:142 inc/task.class.php:546
+#: inc/tickettask.class.php:160
+msgid "Block to use"
+msgstr ""
+
+#: inc/mailtask.class.php:170 inc/task.class.php:548
+#: inc/tickettask.class.php:190
+msgid "Format the description of the childs ticket as a table"
+msgstr ""
+
+#: inc/mailtask.class.php:192 inc/tickettask.class.php:260
+msgid "Actors"
+msgstr ""
+
+#: inc/mailtask.class.php:292
+msgid "Fail to send email"
+msgstr ""
+
+#: inc/mailtask.class.php:297
+msgid "Email sent"
+msgstr ""
+
+#: inc/menu.class.php:75
+msgid "Import metademands"
+msgstr ""
+
+#: inc/menu.class.php:87
+msgid "View progress of current forms"
+msgstr ""
+
+#: inc/metademand.class.php:151
+msgid "Child ticket"
+msgid_plural "Child tickets"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/metademand.class.php:190
+msgid "Demand Progression"
+msgstr ""
+
+#: inc/metademand.class.php:375 inc/metademand.class.php:480
+#: inc/task.class.php:1004 inc/tickettask.class.php:655
+msgid "The category is related to a demand. Thank you to select another"
+msgstr ""
+
+#: inc/metademand.class.php:396 inc/metademand.class.php:515
+msgid "Object to create is mandatory"
+msgstr ""
+
+#: inc/metademand.class.php:506
+msgid ""
+"There are sub-metademands or this is a sub-metademand. This metademand "
+"cannot be in basket mode"
+msgstr ""
+
+#: inc/metademand.class.php:743 inc/metademand.class.php:1328
+msgid "Hide the \"No\" and empty values of fields in the tickets"
+msgstr ""
+
+#: inc/metademand.class.php:751 inc/metademand.class.php:1293
+msgid "Permit multiple form"
+msgstr ""
+
+#: inc/metademand.class.php:759 inc/metademand.class.php:1298
+msgid "Create one ticket for all lines of the basket"
+msgstr ""
+
+#: inc/metademand.class.php:777 inc/metademand.class.php:1131
+msgid "Object to create"
+msgstr ""
+
+#: inc/metademand.class.php:795 inc/metademand.class.php:1338
+msgid "Title color"
+msgstr ""
+
+#: inc/metademand.class.php:804 inc/metademand.class.php:1335
+msgid "Background color"
+msgstr ""
+
+#: inc/metademand.class.php:813 inc/metademand.class.php:1101
+msgid "Allow form modification before validation"
+msgstr ""
+
+#: inc/metademand.class.php:821 inc/metademand.class.php:1105
+msgid "Allow form modification after validation"
+msgstr ""
+
+#: inc/metademand.class.php:829 inc/metademand.class.php:1312
+msgid "Use as basket"
+msgstr ""
+
+#: inc/metademand.class.php:855 inc/metademand.class.php:1115
+msgid "Step-by-step mode"
+msgstr ""
+
+#: inc/metademand.class.php:1084 inc/wizard.class.php:491
+msgid "This form is in maintenance mode"
+msgstr ""
+
+#: inc/metademand.class.php:1212
+msgid "All available categories"
+msgstr ""
+
+#: inc/metademand.class.php:1302
+msgid "You cannot use this parameter if there is more than one category"
+msgstr ""
+
+#: inc/metademand.class.php:1324
+msgid "Need validation to create subticket"
+msgstr ""
+
+#: inc/metademand.class.php:1346
+msgid "Create tasks (not child tickets)"
+msgstr ""
+
+#: inc/metademand.class.php:1356
+msgid "Define initial requester as requester for child tickets"
+msgstr ""
+
+#: inc/metademand.class.php:1363 inc/metademand.class.php:7751
+msgid "Export"
+msgstr ""
+
+#: inc/metademand.class.php:1379
+msgid ""
+"Tasks tree cannot be changed as unresolved related tickets exist or activate "
+"maintenance mode"
+msgstr ""
+
+#: inc/metademand.class.php:1535
+msgid "field add on demand"
+msgstr ""
+
+#: inc/metademand.class.php:1537
+msgid "field update on demand"
+msgstr ""
+
+#: inc/metademand.class.php:1539
+msgid "field delete on demand"
+msgstr ""
+
+#: inc/metademand.class.php:2664
+msgid "There is a problem on object creation"
+msgstr ""
+
+#: inc/metademand.class.php:3548 inc/metademand.class.php:6197
+#: inc/ticket_metademand.class.php:649
+msgid "Child Ticket"
+msgstr ""
+
+#: inc/metademand.class.php:3566 inc/metademand.class.php:6213
+#: inc/ticket_metademand.class.php:661
+msgid "Parent tickets"
+msgid_plural "Parent tickets"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/metademand.class.php:4706
+msgid "Demand add failed"
+msgstr ""
+
+#: inc/metademand.class.php:4711
+#, php-format
+msgid "Demand \"%s\" added with success"
+msgstr ""
+
+#: inc/metademand.class.php:4717
+#, php-format
+msgid "Ticket \"%s\" successfully updated"
+msgstr ""
+
+#: inc/metademand.class.php:4724
+#, php-format
+msgid "%1$s %2$s successfully created"
+msgstr ""
+
+#: inc/metademand.class.php:6959
+msgid "Metademand need a validation"
+msgstr ""
+
+#: inc/metademand.class.php:6961
+msgid "Do you want to validate her?"
+msgstr ""
+
+#: inc/metademand.class.php:6967 inc/metademand.class.php:6975
+#: inc/metademandvalidation.class.php:57 inc/metademandvalidation.class.php:406
+#: inc/metademandvalidation.class.php:415
+#: inc/metademandvalidation.class.php:438
+msgid "Metademand validation"
+msgstr ""
+
+#: inc/metademand.class.php:6991
+msgid "List of tickets / tasks which be created after validation"
+msgstr ""
+
+#: inc/metademand.class.php:7080
+msgid "Demand followup"
+msgstr ""
+
+#: inc/metademand.class.php:7096
+msgid "Existent tickets"
+msgstr ""
+
+#: inc/metademand.class.php:7106 inc/metademand.class.php:7241
+msgid "Due date"
+msgstr ""
+
+#: inc/metademand.class.php:7231
+msgid "Next tickets"
+msgstr ""
+
+#: inc/metademand.class.php:7317
+msgid "Coming"
+msgstr ""
+
+#: inc/metademand.class.php:7338
+msgid "There is no childs tickets"
+msgstr ""
+
+#: inc/metademand.class.php:7780
+msgid "Start the download"
+msgstr ""
+
+#: inc/metademand.class.php:7784
+msgid ""
+"This action may take some time depending on the number of selected "
+"metademands"
+msgstr ""
+
+#: inc/metademand.class.php:7833
+msgid "This action requires PHP extension zip"
+msgstr ""
+
+#: inc/metademand.class.php:7892
+msgid "Configure demands"
+msgstr ""
+
+#: inc/metademand.class.php:8541
+msgid "No file specified"
+msgstr ""
+
+#: inc/metademand.class.php:8556
+msgid "The file is not an XML file"
+msgstr ""
+
+#: inc/metademand.class.php:9168
+msgid "Metademand file to import"
+msgstr ""
+
+#: inc/metademand.class.php:9177
+msgid "Import"
+msgstr ""
+
+#: inc/metademand.class.php:9322
+msgid "Progression of your demand"
+msgstr ""
+
+#: inc/metademand.class.php:9371
+msgid "Done on"
+msgstr ""
+
+#: inc/metademand.class.php:9373
+msgid "In progress"
+msgstr ""
+
+#: inc/metademand.class.php:9386
+msgid "Not yet completed"
+msgstr ""
+
+#: inc/metademand.class.php:9414 inc/wizard.class.php:1093
+msgid "Find a form"
+msgstr ""
+
+#: inc/metademand_resource.class.php:50
+msgid "Link with a metademand"
+msgid_plural "Link with metademands"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/metademand_resource.class.php:173
+msgid "Meta-demands linked"
+msgstr ""
+
+#: inc/metademand_resource.class.php:266
+msgid "Firstname"
+msgstr ""
+
+#: inc/metademand_resource.class.php:270
+msgid "Lastname"
+msgstr ""
+
+#: inc/metademand_resource.class.php:274
+msgid "ContractType"
+msgstr ""
+
+#: inc/metademand_resource.class.php:278
+msgid "Service"
+msgstr ""
+
+#: inc/metademand_resource.class.php:283
+msgid "Secondaries services"
+msgstr ""
+
+#: inc/metademand_resource.class.php:293
+msgid "Arrival date"
+msgstr ""
+
+#: inc/metademand_resource.class.php:297
+msgid "Departure date"
+msgstr ""
+
+#: inc/metademand_resource.class.php:301
+msgid "Resource manager"
+msgstr ""
+
+#: inc/metademandpdf.class.php:255
+msgid "Created on"
+msgstr ""
+
+#: inc/metademandtask.class.php:106
+msgid "This demand is already used in"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:116
+msgid "Add a field"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:373
+#: inc/metademandvalidation.class.php:497
+msgid "Tasks are created"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:378
+#: inc/metademandvalidation.class.php:501
+msgid "Sub-tickets are created"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:383
+msgid "The metademand is validated and affected"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:448
+msgid "Create sub-tickets"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:451
+#: inc/metademandvalidation.class.php:455
+msgid "Create tasks"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:508
+#, php-format
+msgid "Validated by %s on %s"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:521
+msgid "Validate metademands"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:625
+msgid "To validate"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:627
+msgid "Child tickets created"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:629
+msgid "Tasks created"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:631
+msgid "To validate without child"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:633
+msgid "Validate without child"
+msgstr ""
+
+#: inc/metademandvalidation.class.php:636
+msgid "Not subject to validation"
+msgstr ""
+
+#: inc/notificationtargetinterticketfollowup.class.php:100
+msgid "New inter ticket followup"
+msgstr ""
+
+#: inc/notificationtargetinterticketfollowup.class.php:114
+msgid "Ticket technician of target tickets"
+msgstr ""
+
+#: inc/notificationtargetinterticketfollowup.class.php:115
+msgid "Ticket group technician of target tickets"
+msgstr ""
+
+#: inc/notificationtargetinterticketfollowup.class.php:1015
+msgid "Target ticket(s)"
+msgstr ""
+
+#: inc/notificationtargetinterticketfollowup.class.php:1018
+msgctxt "quantity"
+msgid "Number of inter ticket followups"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:52
+msgid "A new form has been created"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:53
+msgid "A form has been completed"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:54
+msgid "A form has been cancelled"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:66 inc/stepform.class.php:388
+msgid "Next group in charge of demand"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:67 inc/stepform.class.php:389
+msgid "Next user in charge of demand"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:68
+msgid "Form requester"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:164 inc/stepform.class.php:387
+msgid "Publisher"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:165 inc/stepformread.class.php:85
+#: inc/stepformread.class.php:179
+msgid "Group in charge of the next step"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:166 inc/stepformread.class.php:86
+#: inc/stepformread.class.php:186
+msgid "User in charge of the next step"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:167
+msgid "Date of the last step"
+msgstr ""
+
+#: inc/notificationtargetstepform.class.php:168
+msgid "Date of the next reminder"
+msgstr ""
+
+#: inc/number.class.php:120 inc/range.class.php:173
+msgid "Step for number"
+msgstr ""
+
+#: inc/number.class.php:126 inc/range.class.php:179
+msgid "Minimal mandatory"
+msgstr ""
+
+#: inc/profile.class.php:46
+msgid "Right management"
+msgid_plural "Rights management"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/profile.class.php:144 inc/profile.class.php:242
+msgid "Create a meta-demand"
+msgstr ""
+
+#: inc/profile.class.php:152 inc/profile.class.php:246
+msgid "Validate a meta-demand"
+msgstr ""
+
+#: inc/profile.class.php:164 inc/profile.class.php:250
+msgid "Fill out a form"
+msgstr ""
+
+#: inc/profile.class.php:172
+msgid "Cancel /delete a form"
+msgstr ""
+
+#: inc/profile.class.php:179 inc/profile.class.php:258
+msgid "Right to update a meta-demand form from the ticket"
+msgstr ""
+
+#: inc/profile.class.php:192 inc/profile.class.php:262
+msgid "Show form selection on connection and replace the create form"
+msgstr ""
+
+#: inc/profile.class.php:200 inc/profile.class.php:266
+msgid "Hide button in menu"
+msgstr ""
+
+#: inc/profile.class.php:254
+msgid "Cancel / delete a form"
+msgstr ""
+
+#: inc/radio.class.php:51
+msgid "Radio button"
+msgstr ""
+
+#: inc/range.class.php:51
+msgid "Range"
+msgstr ""
+
+#: inc/servicecatalog.class.php:69
+msgid "Create a"
+msgstr ""
+
+#: inc/servicecatalog.class.php:69
+msgid "advanced request"
+msgstr ""
+
+#: inc/signature.class.php:51
+msgid "Signature"
+msgstr ""
+
+#: inc/signature.class.php:67
+msgid "Your signature has been uploaded"
+msgstr ""
+
+#: inc/signature.class.php:68
+msgid "Your signature has been deleted"
+msgstr ""
+
+#: inc/signature.class.php:69
+msgid "There was a problem on upload your signature"
+msgstr ""
+
+#: inc/signature.class.php:70
+msgid "There was a problem on delete your signature"
+msgstr ""
+
+#: inc/signature.class.php:71
+msgid "This field is mandatory"
+msgstr ""
+
+#: inc/signature.class.php:78
+msgid "Add your signature"
+msgstr ""
+
+#: inc/signature.class.php:81
+msgid "Clear"
+msgstr ""
+
+#: inc/step.class.php:54
+msgid "Step-by-Step block"
+msgid_plural "Step-by-Step blocks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/step.class.php:315
+msgid "Define a new visibility"
+msgstr ""
+
+#: inc/step.class.php:354
+msgid ""
+"Be careful if all blocks are not assigned, they will be displayed to the "
+"last assigned group"
+msgstr ""
+
+#: inc/step.class.php:414
+msgid "List of visibilities"
+msgstr ""
+
+#: inc/step.class.php:467
+msgid "Sub Block"
+msgstr ""
+
+#: inc/step.class.php:488 inc/step.class.php:507
+msgid "Only visible for this group"
+msgid_plural "Only visible for these groups"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/step.class.php:518
+msgid "Only visible by supervisor"
+msgstr ""
+
+#: inc/step.class.php:522
+msgid "Visible by all"
+msgstr ""
+
+#: inc/step.class.php:538
+msgctxt "button"
+msgid "Delete visibility"
+msgstr ""
+
+#: inc/step.class.php:550
+msgid "The object is created"
+msgstr ""
+
+#: inc/step.class.php:556
+msgid "No visibility defined"
+msgstr ""
+
+#: inc/step.class.php:570 inc/step.class.php:930 inc/step.class.php:1112
+msgid "There is a problem with the setup"
+msgstr ""
+
+#: inc/step.class.php:571
+msgid "Your blocks are not all defined"
+msgstr ""
+
+#: inc/step.class.php:710
+msgid "Only by supervisor"
+msgstr ""
+
+#: inc/step.class.php:721
+msgid "Message displayed before sending to the next supervisor or user"
+msgstr ""
+
+#: inc/step.class.php:863 inc/step.class.php:994
+msgid "Your ticket will be validated by your supervisor"
+msgstr ""
+
+#: inc/step.class.php:872 inc/step.class.php:1019
+msgid "You haven't defined supervisor, you cannot continue this request"
+msgstr ""
+
+#: inc/step.class.php:893
+msgid "This group is already assigned to this block"
+msgstr ""
+
+#: inc/step.class.php:1004 inc/step.class.php:1122
+msgctxt "button"
+msgid "Validate"
+msgstr ""
+
+#: inc/step.class.php:1069
+msgid "Select the next group"
+msgstr ""
+
+#: inc/step.class.php:1260
+msgid "Error assigning to next group"
+msgstr ""
+
+#: inc/stepform.class.php:47 inc/stepformread.class.php:47
+msgid "Step a metademands form"
+msgid_plural "Steps a metademands form"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/stepform.class.php:334 inc/stepformread.class.php:142
+msgid "Form in progress"
+msgid_plural "Forms in progress"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/stepform.class.php:502
+#, php-format
+msgid "You have %s"
+msgstr ""
+
+#: inc/stepform.class.php:504
+msgid "to complete"
+msgstr ""
+
+#: inc/stepform.class.php:512
+msgid "Do you want to see him ?"
+msgstr ""
+
+#: inc/stepform.class.php:514
+msgid "Do you want to see them ?"
+msgstr ""
+
+#: inc/stepform.class.php:538
+msgid "Your form to complete"
+msgid_plural "Your forms to complete"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/stepform.class.php:568
+msgid "Edit by"
+msgstr ""
+
+#: inc/stepform.class.php:578 inc/stepformread.class.php:83
+#: inc/stepformread.class.php:174
+msgid "Step"
+msgstr ""
+
+#: inc/task.class.php:226
+msgid "Task type"
+msgstr ""
+
+#: inc/task.class.php:349
+msgid "You don't have the ticket creation right"
+msgstr ""
+
+#: inc/task.class.php:371
+msgid "You cannot add new tasks if linked tickets are not solved"
+msgstr ""
+
+#: inc/task.class.php:495
+msgid "Add a task"
+msgstr ""
+
+#: inc/task.class.php:530
+msgid "Tasks"
+msgstr ""
+
+#: inc/task.class.php:545
+msgid "Level"
+msgstr ""
+
+#: inc/task.class.php:549 inc/tickettask.class.php:198
+msgid "Block parent ticket resolution"
+msgstr ""
+
+#: inc/task.class.php:718
+msgid "Recipients"
+msgstr ""
+
+#: inc/task.class.php:744 inc/task.class.php:753
+msgid "Root"
+msgstr ""
+
+#: inc/task.class.php:1139
+msgctxt "button"
+msgid "Update block to use"
+msgstr ""
+
+#: inc/tel.class.php:139 inc/text.class.php:136
+msgid "User information to get"
+msgstr ""
+
+#: inc/tel.class.php:159 inc/text.class.php:157
+msgid "Regex to respect"
+msgstr ""
+
+#: inc/textarea.class.php:54
+msgid "Textarea"
+msgstr ""
+
+#: inc/textarea.class.php:124
+msgid "Use richt text"
+msgstr ""
+
+#: inc/textarea.class.php:144
+msgid "Not available with Rich text option"
+msgstr ""
+
+#: inc/textarea.class.php:797
+msgid "The description field is mandatory"
+msgstr ""
+
+#: inc/ticket.class.php:51
+msgid "Linked ticket"
+msgstr ""
+
+#: inc/ticket.class.php:295
+msgid ""
+"The ticket cannot be resolved or closed until all child tickets are not "
+"resolved"
+msgstr ""
+
+#: inc/ticket_metademand.class.php:87 inc/ticket_metademand.class.php:90
+msgid "Linked opened tickets"
+msgstr ""
+
+#: inc/ticket_metademand.class.php:266
+msgctxt "status"
+msgid "In progress"
+msgstr ""
+
+#: inc/ticket_metademand.class.php:269
+msgctxt "status"
+msgid "To close"
+msgstr ""
+
+#: inc/ticket_metademand.class.php:272
+msgctxt "status"
+msgid "Closed"
+msgstr ""
+
+#: inc/ticketfield.class.php:72
+msgid "Ticket field"
+msgid_plural "Ticket fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/ticketfield.class.php:158
+msgid "Requester login"
+msgstr ""
+
+#: inc/ticketfield.class.php:162
+msgid "Requester name"
+msgstr ""
+
+#: inc/ticketfield.class.php:166
+msgid "Requester firstname"
+msgstr ""
+
+#: inc/ticketfield.class.php:170
+msgid "Requester email"
+msgstr ""
+
+#: inc/ticketfield.class.php:271 inc/ticketfield.class.php:280
+msgid "Synchronise with ticket template"
+msgstr ""
+
+#: inc/tickettask.class.php:242
+msgid "Create after the task"
+msgstr ""
+
+#: inc/time.class.php:51
+msgid "Time"
+msgstr ""
+
+#: inc/titleblock.class.php:51
+msgid "Block title"
+msgstr ""
+
+#: inc/tools.class.php:49
+msgid "Tools"
+msgstr ""
+
+#: inc/tools.class.php:113
+msgid "Duplicates fields options"
+msgstr ""
+
+#: inc/tools.class.php:133
+msgid "Number of duplicates"
+msgstr ""
+
+#: inc/tools.class.php:156
+msgid "No duplicates founded"
+msgstr ""
+
+#: inc/tools.class.php:189
+msgid "Empty fields options"
+msgstr ""
+
+#: inc/tools.class.php:238
+msgid "No empty field options founded"
+msgstr ""
+
+#: inc/tools.class.php:270
+msgid "Empty custom values"
+msgstr ""
+
+#: inc/tools.class.php:330
+msgctxt "button"
+msgid "Fix empty custom values"
+msgstr ""
+
+#: inc/tools.class.php:342
+msgid "No empty custom values founded"
+msgstr ""
+
+#: inc/tools.class.php:449
+msgid "Ranks problem with fields"
+msgstr ""
+
+#: inc/tools.class.php:496
+msgid "No problems with ranks found"
+msgstr ""
+
+#: inc/upload.class.php:52
+msgid "Add attachment"
+msgstr ""
+
+#: inc/upload.class.php:178
+msgid "Number of documents allowed"
+msgstr ""
+
+#: inc/wizard.class.php:71
+msgid "Wizard overview"
+msgstr ""
+
+#: inc/wizard.class.php:292 inc/wizard.class.php:302
+msgid "More informations"
+msgstr ""
+
+#: inc/wizard.class.php:353
+msgctxt "button"
+msgid "Your forms"
+msgstr ""
+
+#: inc/wizard.class.php:373
+msgid "Your models"
+msgstr ""
+
+#: inc/wizard.class.php:379
+msgid "Your created forms"
+msgstr ""
+
+#: inc/wizard.class.php:492
+msgid "Please come back later"
+msgstr ""
+
+#: inc/wizard.class.php:566
+msgid "Did you know that there is an FAQ article that may be able to help you?"
+msgstr ""
+
+#: inc/wizard.class.php:574
+msgid "Click here for more informations"
+msgstr ""
+
+#: inc/wizard.class.php:611
+msgid "What you want to do ?"
+msgstr ""
+
+#: inc/wizard.class.php:639
+msgid "Form choice"
+msgstr ""
+
+#: inc/wizard.class.php:684
+msgid "You don't have the right to update tickets"
+msgstr ""
+
+#: inc/wizard.class.php:690
+msgid "You don't have the right to create meta-demand"
+msgstr ""
+
+#: inc/wizard.class.php:859
+msgid "Report an incident"
+msgstr ""
+
+#: inc/wizard.class.php:861
+msgid "Make a request"
+msgstr ""
+
+#: inc/wizard.class.php:865
+msgid "Report a problem"
+msgstr ""
+
+#: inc/wizard.class.php:867
+msgid "Make a change request"
+msgstr ""
+
+#: inc/wizard.class.php:1165
+#, php-format
+msgid "You have %d draft"
+msgid_plural "You have %d drafts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/wizard.class.php:1294 inc/wizard.class.php:1354
+msgctxt "button"
+msgid "Add to basket"
+msgstr ""
+
+#: inc/wizard.class.php:1364
+msgctxt "button"
+msgid "Validate your basket"
+msgstr ""
+
+#: inc/wizard.class.php:1437
+msgctxt "button"
+msgid "See basket summary & send it"
+msgstr ""
+
+#: inc/wizard.class.php:1543
+msgid "Thanks to fill mandatory fields"
+msgstr ""
+
+#: inc/wizard.class.php:1544
+msgid "These fields don\\'t respect regex"
+msgstr ""
+
+#: inc/wizard.class.php:1551
+msgctxt "button"
+msgid "Save & send to another user / group"
+msgstr ""
+
+#: inc/wizard.class.php:1687
+msgid "You do not have access to the form"
+msgstr ""
+
+#: inc/wizard.class.php:1783
+msgid "You have items on your basket"
+msgstr ""
+
+#: inc/wizard.class.php:2082
+msgctxt "button"
+msgid "Cancel form"
+msgstr ""
+
+#: inc/wizard.class.php:2090
+msgid "Previous"
+msgstr ""
+
+#: inc/wizard.class.php:2132
+msgid "Previous user"
+msgstr ""
+
+#: inc/wizard.class.php:2142
+msgid "Previous data edited"
+msgstr ""
+
+#: inc/wizard.class.php:3419
+#, php-format
+msgid "Date %s cannot be less than today's date"
+msgstr ""
+
+#: inc/wizard.class.php:3430
+#, php-format
+msgid "Date %1$s cannot be greater than date %2$s"
+msgstr ""
+
+#: inc/wizard.class.php:3472
+#, php-format
+msgid "Too much documents are upload, max %s. Please correct: %s"
+msgstr ""
+
+#: inc/wizard.class.php:3484
+#, php-format
+msgid "Field do not correspond to the expected format. Please correct: %s"
+msgstr ""
+
+#: inc/yesno.class.php:51
+msgid "Yes / No"
+msgstr ""

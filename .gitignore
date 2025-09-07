@@ -1,0 +1,31 @@
+# Database backups
+*.sql
+
+# Log files
+files/logs/*
+!files/logs/.htaccess
+
+# Session files  
+files/sessions/*
+!files/sessions/.htaccess
+
+# Temporary files
+files/tmp/*
+!files/tmp/.htaccess
+
+# Cache files
+files/_cache/*
+!files/_cache/.htaccess
+
+# Lock files
+files/_lock/*
+!files/_lock/.htaccess
+
+# Config with sensitive data
+config/config_db.php
+
+# Large user files
+files/_pictures/*
+files/_documents/*
+files/_uploads/*
+files/_dumps/*

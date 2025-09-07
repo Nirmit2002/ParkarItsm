@@ -1,0 +1,189 @@
+[2025-09-03 08:38:11] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: ALTER TABLE `glpi_plugin_mydashboard_userwidgets` DROP CONSTRAINT `glpi_plugin_mydashboard_userwidgets_ibfk_1`
+  Error: Constraint 'glpi_plugin_mydashboard_userwidgets_ibfk_1' does not exist.
+  Backtrace :
+  src/DBmysql.php:1076                               DBmysql->doQuery()
+  marketplace/mydashboard/hook.php:240               DBmysql->runFile()
+  src/Plugin.php:955                                 plugin_mydashboard_install()
+  :                                                  Plugin->install()
+  src/Marketplace/Controller.php:546                 call_user_func()
+  src/Marketplace/Controller.php:436                 Glpi\Marketplace\Controller->setPluginState()
+  src/Marketplace/Controller.php:179                 Glpi\Marketplace\Controller->installPlugin()
+  ajax/marketplace.php:75                            Glpi\Marketplace\Controller->downloadPlugin()
+  {"user":"2@srv01prod"} 
+[2025-09-04 16:19:07] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projectteams` (`projects_id`, `itemtype`, `items_id`) VALUES ('7', 'Group', '3')
+  Error: Duplicate entry '7-Group-3' for key 'glpi_projectteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  front/projectteam.form.php:50                      CommonDBTM->add()
+  {"user":"2@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'User', '8')
+  Error: Duplicate entry '8-User-8' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'Group', '3')
+  Error: Duplicate entry '8-Group-3' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'User', '8')
+  Error: Duplicate entry '8-User-8' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'User', '8')
+  Error: Duplicate entry '8-User-8' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'Group', '3')
+  Error: Duplicate entry '8-Group-3' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:20] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('8', 'Group', '3')
+  Error: Duplicate entry '8-Group-3' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 17:47:42] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('7', 'User', '10')
+  Error: Duplicate entry '7-User-10' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
+[2025-09-04 18:49:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('10', 'User', '9')
+  Error: Duplicate entry '10-User-9' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-04 18:49:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('10', 'User', '9')
+  Error: Duplicate entry '10-User-9' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-04 18:49:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('10', 'User', '9')
+  Error: Duplicate entry '10-User-9' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-04 18:49:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('10', 'User', '8')
+  Error: Duplicate entry '10-User-8' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-04 18:49:41] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projectteams` (`projects_id`, `itemtype`, `items_id`) VALUES ('11', 'User', '10')
+  Error: Duplicate entry '11-User-10' for key 'glpi_projectteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/Project.php:2601                               CommonDBTM->add()
+  ajax/kanban.php:304                                Project->addTeamMember()
+  {"user":"10@srv01prod"} 
+[2025-09-04 19:19:42] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('15', 'User', '9')
+  Error: Duplicate entry '15-User-9' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-04 19:20:09] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('15', 'User', '8')
+  Error: Duplicate entry '15-User-8' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"9@srv01prod"} 
+[2025-09-05 14:01:01] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_projecttaskteams` (`projecttasks_id`, `itemtype`, `items_id`) VALUES ('16', 'User', '7')
+  Error: Duplicate entry '16-User-7' for key 'glpi_projecttaskteams.unicity'
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:726                             DBmysql->insert()
+  src/CommonDBTM.php:1345                            CommonDBTM->addToDB()
+  src/ProjectTask.php:1865                           CommonDBTM->add()
+  ajax/kanban.php:304                                ProjectTask->addTeamMember()
+  {"user":"7@srv01prod"} 
